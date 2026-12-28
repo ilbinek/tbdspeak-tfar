@@ -1,0 +1,18 @@
+{
+  "id": "tfar",
+  "name": "TFAR",
+  "version": "3.2.1",
+  "api": "0.8",
+  "description": "Task Force Arrowhead Radio for Arma 3: radios, speech by distance and direction, vehicle intercoms.",
+  "homepage": "https://github.com/ilbinek/tbdspeak-tfar",
+  "license": "APL-SA",
+  "permissions": ["voice", "mic", "session.read", "self.name", "self.channel", "net.listen", "peers", "game_files"],
+  "listen": [
+    {"name": "arma", "kind": "websocket", "port": 9877, "path": "/extlink"}
+  ],
+  "window": "Debug view",
+  "game_files": {
+    "game": "arma3-tfar",
+    "files": [{"name": "task_force_radio_pipe_x64.dll"}]
+  }
+}
